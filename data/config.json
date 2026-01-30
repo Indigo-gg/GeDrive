@@ -1,0 +1,63 @@
+{
+  "backupSources": [
+    {
+      "id": "mkxynqo1rrya4dnsv",
+      "name": "AA-study",
+      "path": "D:\\AA-study",
+      "enabled": true,
+      "schedule": "weekly",
+      "time": "17:00",
+      "createdAt": "2026-01-28T11:47:35.233Z"
+    },
+    {
+      "id": "mkxyqpdcv4mvqzq1t",
+      "name": "创作屋",
+      "path": "D:\\创作屋",
+      "enabled": true,
+      "schedule": "monthly",
+      "time": "15:00",
+      "createdAt": "2026-01-28T11:49:53.520Z"
+    },
+    {
+      "id": "mkytymvql3gwejz8s",
+      "name": "book",
+      "path": "D:\\book",
+      "enabled": true,
+      "schedule": "monthly",
+      "time": "15:00",
+      "createdAt": "2026-01-29T02:23:51.638Z"
+    },
+    {
+      "id": "mkz3os9slsr7wt4pg",
+      "name": "iPhone21备份",
+      "path": "D:\\backup\\vphone",
+      "enabled": true,
+      "schedule": "monthly",
+      "time": "15:00",
+      "createdAt": "2026-01-29T06:56:08.224Z"
+    },
+    {
+      "id": "mkz4fm71es2vu1y14",
+      "name": "备份记录表",
+      "path": "D:\\backup\\gege_drive\\data",
+      "enabled": true,
+      "schedule": "weekly",
+      "time": "15:00",
+      "createdAt": "2026-01-29T07:17:00.061Z"
+    }
+  ],
+  "encryption": {
+    "enabled": true,
+    "password": ""
+  },
+  "cloud": {
+    "remoteName": "gdrive",
+    "remotePath": "backups/gege_drive"
+  },
+  "localRetentionDays": 7,
+  "settings": {
+    "autoStart": false,
+    "minimizeToTray": true,
+    "notifications": true
+  }
+}
